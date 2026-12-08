@@ -54,9 +54,9 @@
    "params_file": null,
    "files": {
     "current_month.json": "ad0cb4320e1f0e8c2d0d9648ce15b771d4a3f62e3ec90155c462744c4e5f3e62",
-    "eonet.json": "f5d9ef2d6b9beb2f2772139ce047be92f3c4ae20818e835a428bae9a153c9b85",
-    "live.json": "85aed82237e585517665666f8debd798bc987112bc34265784e1d33d06c4e8d5",
-    "tle.json": "efbd81ce63c5ea9357411dfd8c5fd90b5343062df9e00522e9b6769464921008"
+    "eonet.json": "1aca711db92bb503bf431d06c9a1065bec8ffcc71a1128ce415c0cb383e3a49b",
+    "live.json": "9bd0a75efb83bb15e10203e03e9fe2afd744378558ac37c6ff8fe5b1ff9c33d8",
+    "tle.json": "db1d3f496a69d33f3f27df29bb66672a8180378d636a16f62b1ddfe24ab9eec9"
    },
    "consistent": true,
    "problems": []
@@ -663,7 +663,7 @@
    "purpose": "Open NASA EONET wildfire events (curated; a different source from the FIRMS detections), latest point per event",
    "source": "NASA EONET API v3, category wildfires, status open (scripts/build_eonet.py)",
    "bytes": 1715349,
-   "sha256": "f5d9ef2d6b9beb2f2772139ce047be92f3c4ae20818e835a428bae9a153c9b85",
+   "sha256": "1aca711db92bb503bf431d06c9a1065bec8ffcc71a1128ce415c0cb383e3a49b",
    "format": "json",
    "top_level_keys": [
     "fetched_utc",
@@ -674,7 +674,7 @@
     "date_range",
     "events"
    ],
-   "fetched_utc": "2026-12-07T15:15Z",
+   "fetched_utc": "2026-12-08T15:28Z",
    "fit_version": null
   },
   {
@@ -752,8 +752,8 @@
    "dataset": "live",
    "purpose": "Recent raw detections binned to a 0.5 degree grid for the globe; not harmonized, not the Suomi-NPP record, not comparable with the historical calendars",
    "source": "NASA FIRMS near-real-time: VIIRS 375 m NOAA-20 and NOAA-21, MODIS Terra/Aqua (raw, uncorrected)",
-   "bytes": 925535,
-   "sha256": "85aed82237e585517665666f8debd798bc987112bc34265784e1d33d06c4e8d5",
+   "bytes": 951358,
+   "sha256": "9bd0a75efb83bb15e10203e03e9fe2afd744378558ac37c6ff8fe5b1ff9c33d8",
    "format": "json",
    "top_level_keys": [
     "fetched_utc",
@@ -762,7 +762,7 @@
     "field_definitions",
     "hottest_cells_rank_by"
    ],
-   "fetched_utc": "2026-12-07T15:15Z",
+   "fetched_utc": "2026-12-08T15:28Z",
    "fit_version": null
   },
   {
@@ -987,14 +987,14 @@
    "purpose": "Orbital elements for the satellite view",
    "source": "CelesTrak public two-line elements via tle.ivanstanojevic.me",
    "bytes": 1809,
-   "sha256": "efbd81ce63c5ea9357411dfd8c5fd90b5343062df9e00522e9b6769464921008",
+   "sha256": "db1d3f496a69d33f3f27df29bb66672a8180378d636a16f62b1ddfe24ab9eec9",
    "format": "json",
    "top_level_keys": [
     "source",
     "fetched",
     "satellites"
    ],
-   "fetched_utc": "2026-12-07T15:15Z",
+   "fetched_utc": "2026-12-08T15:29Z",
    "fit_version": null
   },
   {
