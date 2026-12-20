@@ -54,9 +54,9 @@
    "params_file": null,
    "files": {
     "current_month.json": "ad0cb4320e1f0e8c2d0d9648ce15b771d4a3f62e3ec90155c462744c4e5f3e62",
-    "eonet.json": "02ed6ed8771e81fe9b323501e0a2539d27334ee315b9e2d3716747b3305a2946",
+    "eonet.json": "1e6cddd10da6cba921dc80c7bb1ffdb821b876a7efd6869fa5bd12a628210cf8",
     "live.json": "d479f51bbc238636e888b69eab998624542ecdcdd0860a9b4d173e8ab5bc318c",
-    "tle.json": "d2a83d21f02f99d91e963ccbdb2c3dbd65d10fc340200f53cb0d08350a897e4e"
+    "tle.json": "20c9e3b329f2c0ddc8b4dd26174a2a381bbfc0e3b5eb91b07cfc9f08d51b31cd"
    },
    "consistent": true,
    "problems": []
@@ -662,8 +662,8 @@
    "dataset": "live",
    "purpose": "Open NASA EONET wildfire events (curated; a different source from the FIRMS detections), latest point per event",
    "source": "NASA EONET API v3, category wildfires, status open (scripts/build_eonet.py)",
-   "bytes": 1717425,
-   "sha256": "02ed6ed8771e81fe9b323501e0a2539d27334ee315b9e2d3716747b3305a2946",
+   "bytes": 1718712,
+   "sha256": "1e6cddd10da6cba921dc80c7bb1ffdb821b876a7efd6869fa5bd12a628210cf8",
    "format": "json",
    "top_level_keys": [
     "fetched_utc",
@@ -674,7 +674,7 @@
     "date_range",
     "events"
    ],
-   "fetched_utc": "2026-12-18T10:31Z",
+   "fetched_utc": "2026-12-20T10:09Z",
    "fit_version": null
   },
   {
@@ -987,14 +987,14 @@
    "purpose": "Orbital elements for the satellite view",
    "source": "CelesTrak public two-line elements via tle.ivanstanojevic.me",
    "bytes": 1809,
-   "sha256": "d2a83d21f02f99d91e963ccbdb2c3dbd65d10fc340200f53cb0d08350a897e4e",
+   "sha256": "20c9e3b329f2c0ddc8b4dd26174a2a381bbfc0e3b5eb91b07cfc9f08d51b31cd",
    "format": "json",
    "top_level_keys": [
     "source",
     "fetched",
     "satellites"
    ],
-   "fetched_utc": "2026-12-19T10:03Z",
+   "fetched_utc": "2026-12-20T10:09Z",
    "fit_version": null
   },
   {
